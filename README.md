@@ -73,15 +73,21 @@ In [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent), d
 Systems and Computer Engineering · In progress
 
 <details>
-<summary>Additional education through Coursera</summary>
+<summary>Certifications and additional education</summary>
 
-### Universidad de los Andes
+### IBM · Cognitive Class
+
+- [Python 101 for Data Science](https://courses.cognitiveclass.ai/certificates/befea39d21d64e21b424f3eebf7e4fd2)
+- [Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/6ab42d6040074febb391a6c405a7716e)
+- [Data Visualization with Python](https://courses.cognitiveclass.ai/certificates/e7a9d3ed2f07479ea6f29089bdaa71a3)
+
+### Universidad de los Andes · Coursera
 
 - [Introduction to Applied Data Science](https://www.coursera.org/learn/introduccion-ciencia-de-datos-aplicada)
 - [Data Integration and Preparation](https://www.coursera.org/learn/integracion-y-preparacion-de-datos)
 - [Predictive Modeling with Machine Learning](https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico)
 
-### École Polytechnique Fédérale de Lausanne — EPFL
+### École Polytechnique Fédérale de Lausanne (EPFL) · Coursera
 
 - [Numerical Analysis for Engineers](https://www.coursera.org/learn/analyse-numerique)
 
