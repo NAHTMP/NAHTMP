@@ -1,52 +1,44 @@
 # Alex Herrera · NAHTMP
 
-Systems and Computer Engineering student at **Universidad Nacional de Colombia** in Bogotá, Colombia.
+I study Systems and Computer Engineering at **Universidad Nacional de Colombia** in Bogotá. I build software for data analysis and mathematical modeling, mostly in Python.
 
-I build software for data analysis, mathematical modeling and developer tools. Python is my primary language. I also work with TypeScript, Java and C++.
+I’m currently building **Precisio**, a scientific calculator in TypeScript. One question I’m working on is how to carry measurement uncertainty through a calculation.
 
-## How I work
+## Engineering philosophy
 
-Before optimizing a loop, I ask whether the problem needs that loop at all. In [Discreta](https://github.com/NAHTMP/discreta), counting the ones in each binary feature lets me compute exact silhouette scores without storing a matrix of pairwise distances.
+**Before optimizing a loop, I ask whether I need it at all.** I look for a simpler formulation, a better way to represent the data, or a result I can derive directly. In Discreta, counting the ones in each binary feature lets me compute exact silhouette scores without storing a matrix of pairwise distances.
 
-I like to check a result in a second way. In my [tennis model](https://github.com/NAHTMP/tennis-markov-model), I compared a closed-form probability with simulated games. In the [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent), deterministic rules check claims from a language model against the records it received.
+**I design around what can change independently.** For a calculator, switching from a keyboard to a touchscreen should leave the math untouched. I keep the calculation engine separate from input and display logic so I can test each part on its own.
+
+**I try to prove myself wrong.** When two approaches disagree, I check the assumptions behind each one. In my tennis model, I compared a formula with simulated games. Agreement helps check the implementation. Whether the model describes real matches is a separate question.
 
 ## Selected projects
 
-| Project | What to explore |
+| Project | What it does |
 | --- | --- |
-| [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent) | A Python CLI and desktop app that compares NVD and GitHub advisories, flags conflicting evidence and produces Spanish-language reports. |
-| [Discreta](https://github.com/NAHTMP/discreta) | Binary clustering with Hamming distance, bit-packed observations and deterministic mode refinement. |
-| [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model) | An analysis of 100,684 ATP matches from 1991–2025 to estimate how often a server wins a game given their probability of winning a point. |
-| [Lieou](https://github.com/NAHTMP/misostasis) | A team project for discovering local places, built with TypeScript, Next.js and PostGIS. |
-| [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Seven offline tools for comparing follower snapshots, measuring reciprocity and detecting communities in directed graphs. |
-| [Nexum](https://github.com/NAHTMP/nexum) | A Python visualization of directed cycles and binary search trees that forbids self-loops and reciprocal edges. Includes Java and C++ examples. |
+| [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent) | Checks AI-generated claims against NVD and GitHub advisories and flags conflicting evidence. |
+| [Discreta](https://github.com/NAHTMP/discreta) | Clusters binary data using Hamming distance and shows which features characterize each group. |
+| [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model) | Uses serve statistics from 100,684 ATP matches to model the probability of holding serve. |
+| [Lieou](https://github.com/NAHTMP/misostasis) | Helps people discover nearby places. Built with a team using Next.js and PostGIS. |
+| [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Compares follower snapshots and detects communities in social graphs, entirely offline. |
+| [Nexum](https://github.com/NAHTMP/nexum) | Visualizes how directed cycles and binary search trees can coexist without reciprocal edges. |
 
 ## Technical skills
 
-- **Languages** — Python, TypeScript, Java, C++, JavaScript, SQL
-- **Applications** — React, Next.js, JavaFX, Tkinter, Typer, HTTPX
-- **Data** — PostgreSQL, PostGIS, MySQL, SQLite, Jupyter, Matplotlib
-- **Development and testing** — Git, GitHub Actions, pytest, unittest, Ruff, Maven
-- **Methods** — Graph algorithms, categorical clustering, Markov chains, Monte Carlo simulation and numerical analysis
+- **Languages** · Python, TypeScript, Java, C++, JavaScript, SQL
+- **Applications and data** · React, Next.js, JavaFX, PostgreSQL, PostGIS, MySQL, SQLite
+- **Development and testing** · Git, GitHub Actions, pytest, Vitest, Ruff, Maven
 
-## Education and coursework
-
-**Universidad Nacional de Colombia** · Systems and Computer Engineering, in progress
-
-Selected coursework completed through Coursera
+<details>
+<summary>Selected coursework on Coursera</summary>
 
 - **Universidad de los Andes** · [Applied Data Science](https://www.coursera.org/learn/introduccion-ciencia-de-datos-aplicada), [Data Integration and Preparation](https://www.coursera.org/learn/integracion-y-preparacion-de-datos), [Predictive Modeling with Machine Learning](https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico)
 - **EPFL** · [Numerical Analysis for Engineers](https://www.coursera.org/learn/analyse-numerique)
 
-## Languages
+</details>
 
-Spanish (native) · English (C1+) · French (B2+)  
-Currently learning Portuguese and German.
+## Languages and contact
 
-## Current interests
+Spanish (native) · English (C1+) · French (B2+) · Learning Portuguese and German
 
-I'm exploring how scientific calculators can propagate measurement uncertainty and how data structures affect the cost of statistical calculations.
-
-## Contact
-
-[Email](mailto:nah.alexander.nah@gmail.com) · [GitHub](https://github.com/NAHTMP)
+[Email me](mailto:nah.alexander.nah@gmail.com) · [GitHub](https://github.com/NAHTMP)
