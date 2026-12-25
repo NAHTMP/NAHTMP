@@ -1,60 +1,52 @@
-﻿# Hi, it's NAHTMP 👋
+# Alex Herrera · NAHTMP
 
-I'm a curious and analytical developer passionate about **Python**, **Java**, **AI/ML**, **data structures**, and **full-stack development**. I build projects that combine logic, data, and creativity — from financial applications and vulnerability-intelligence agents to composite data structures and mathematical simulations.
+Systems and Computer Engineering student at **Universidad Nacional de Colombia** in Bogotá, Colombia.
 
----
+I build software for data analysis, mathematical modeling and developer tools. Python is my primary language. I also work with TypeScript, Java and C++.
 
-## 🛠 Languages & Skills
+## How I work
 
-- **Programming Languages:** Python (specialist), Java, C++, JavaScript, HTML, CSS, C#, Jupyter Notebook
-- **Databases:** SQLite
-- **Tools & Frameworks:** Git, GitHub, Maven, Pygame, Tkinter, Typer, HTTPX, basic ML/AI libraries
-- **Spoken Languages:** EN (C1+) | ES (C2) | FR (B2+) | LU (currently learning)
+Before optimizing a loop, I ask whether the problem needs that loop at all. In [Discreta](https://github.com/NAHTMP/discreta), counting the ones in each binary feature lets me compute exact silhouette scores without storing a matrix of pairwise distances.
 
-I enjoy combining coding skills with analytical thinking to design projects that solve problems or experiment with data in innovative ways.
+I like to check a result in a second way. In my [tennis model](https://github.com/NAHTMP/tennis-markov-model), I compared a closed-form probability with simulated games. In the [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent), deterministic rules check claims from a language model against the records it received.
 
----
+## Selected projects
 
-## 🚀 Featured Projects
+| Project | What to explore |
+| --- | --- |
+| [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent) | A Python CLI and desktop app that compares NVD and GitHub advisories, flags conflicting evidence and produces Spanish-language reports. |
+| [Discreta](https://github.com/NAHTMP/discreta) | Binary clustering with Hamming distance, bit-packed observations and deterministic mode refinement. |
+| [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model) | An analysis of 100,684 ATP matches from 1991–2025 to estimate how often a server wins a game given their probability of winning a point. |
+| [Lieou](https://github.com/NAHTMP/misostasis) | A team project for discovering local places, built with TypeScript, Next.js and PostGIS. |
+| [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Seven offline tools for comparing follower snapshots, measuring reciprocity and detecting communities in directed graphs. |
+| [Nexum](https://github.com/NAHTMP/nexum) | A Python visualization of directed cycles and binary search trees that forbids self-loops and reciprocal edges. Includes Java and C++ examples. |
 
-### [Nexum — Composite Directed Data Structure](https://github.com/NAHTMP/nexum)
-- Python (primary), C++, and Java implementations
-- Combines a directed circular list, real auxiliary navigation nodes, an external directed cycle, and binary search trees
-- Enforces a strict unidirectional edge constraint (no reciprocal edges, no self-loops)
-- Minimum three primary nodes; 15-test suite; programmatic Pygame visualization with no external image or font assets
+## Technical skills
 
-### [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent)
-- Python application (CLI + Tkinter GUI) combining NVD and GitHub Advisory Database records
-- Uses an LLM to produce structured claims and deterministic rules to validate them against evidence
-- 452 tests, Ruff, GitHub Actions CI, MIT License
+- **Languages** — Python, TypeScript, Java, C++, JavaScript, SQL
+- **Applications** — React, Next.js, JavaFX, Tkinter, Typer, HTTPX
+- **Data** — PostgreSQL, PostGIS, MySQL, SQLite, Jupyter, Matplotlib
+- **Development and testing** — Git, GitHub Actions, pytest, unittest, Ruff, Maven
+- **Methods** — Graph algorithms, categorical clustering, Markov chains, Monte Carlo simulation and numerical analysis
 
-### [CashControl](https://github.com/NAHTMP/CashControl)
-- Java desktop application for managing personal finances
-- Dashboards, transaction tracking, savings and investments management
-- Clean architecture and modular design
+## Education and coursework
 
-### [weed_ai_and_statistics](https://github.com/N-A13XAND3R/weed_ai_and_statistics)
-- Python & SQLite project combining AI, statistics, and data processing
-- Implements k-modes clustering and data visualization tools
+**Universidad Nacional de Colombia** · Systems and Computer Engineering, in progress
 
-### [InteractiveMathematicalDemonstrations](https://github.com/N-A13XAND3R/InteractiveMathematicalDemonstrations)
-- Collaborative web platform for interactive learning and classroom management
-- Backend classes (`Professor`, `Student`, `User`), security layer (text→hex→RSA), utilities, and responsive UI
+Selected coursework completed through Coursera
 
----
+- **Universidad de los Andes** · [Applied Data Science](https://www.coursera.org/learn/introduccion-ciencia-de-datos-aplicada), [Data Integration and Preparation](https://www.coursera.org/learn/integracion-y-preparacion-de-datos), [Predictive Modeling with Machine Learning](https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico)
+- **EPFL** · [Numerical Analysis for Engineers](https://www.coursera.org/learn/analyse-numerique)
 
-## 🌱 Currently Learning
-- Machine learning and AI models in Python
-- Web development integrating front-end and back-end
-- Optimizing code structure and scalable architectures
+## Languages
 
----
+Spanish (native) · English (C1+) · French (B2+)  
+Currently learning Portuguese and German.
 
-## 💡 Philosophy
-I approach software development with **curiosity and logic**, exploring the core of problems to find elegant, effective, and maintainable solutions.
+## Current interests
 
----
+I'm exploring how scientific calculators can propagate measurement uncertainty and how data structures affect the cost of statistical calculations.
 
-## 📫 Connect with me
-- GitHub: [NAHTMP](https://github.com/NAHTMP)
-- Email: nah.alexander.nah@gmail.com
+## Contact
+
+[Email](mailto:nah.alexander.nah@gmail.com) · [GitHub](https://github.com/NAHTMP)
