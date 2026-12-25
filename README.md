@@ -58,6 +58,10 @@ In [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent), d
 | [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Seven offline analytical tools for historical relationship analysis, graph exploration and community detection. |
 | [Nexum](https://github.com/NAHTMP/nexum) | Composite data structure combining directed cycles, auxiliary navigation nodes and binary search trees under strict directional constraints. |
 
+## Open-source contributions
+
+- **[Gaphor — PR #4487](https://github.com/gaphor/gaphor/pull/4487)** — Diagnosed and implemented a fix for incorrect keyboard movement of rotated diagram elements using affine coordinate transformations. Validated the solution with 32 regression tests, introducing no additional test failures against the upstream baseline.
+
 ## Technical skills
 
 - **Programming languages** — Python, TypeScript, Java, C++, JavaScript, SQL
