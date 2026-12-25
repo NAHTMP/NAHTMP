@@ -1,44 +1,98 @@
 # Alexander Herrera · NAHTMP
 
-I study Systems and Computer Engineering at **Universidad Nacional de Colombia** in Bogotá. I build software for data analysis and mathematical modeling, mostly in Python.
+Systems and Computer Engineering student at **Universidad Nacional de Colombia** in Bogotá, Colombia.
 
-I’m currently building **Precisio**, a scientific calculator in TypeScript. One question I’m working on is how to carry measurement uncertainty through a calculation.
+My interests lie at the intersection of software engineering, applied mathematics, artificial intelligence and computational optimization. I enjoy translating theoretical concepts into functional software and exploring alternative approaches to computational problems.
+
+Python is my primary programming language. I also work with TypeScript, Java, C++ and JavaScript.
+
+I'm currently developing **Precisio**, a scientific calculator with native measurement uncertainty propagation.
 
 ## Engineering philosophy
 
-**Before optimizing a loop, I ask whether I need it at all.** I look for a simpler formulation, a better way to represent the data, or a result I can derive directly. In Discreta, counting the ones in each binary feature lets me compute exact silhouette scores without storing a matrix of pairwise distances.
+My approach to engineering is grounded in first-principles reasoning, mathematical abstraction and continuous experimentation. I enjoy questioning assumptions, identifying fundamental constraints and understanding why a solution works.
 
-**I design around what can change independently.** For a calculator, switching from a keyboard to a touchscreen should leave the math untouched. I keep the calculation engine separate from input and display logic so I can test each part on its own.
+### Problem solving and optimization
 
-**I try to prove myself wrong.** When two approaches disagree, I check the assumptions behind each one. In my tennis model, I compared a formula with simulated games. Agreement helps check the implementation. Whether the model describes real matches is a separate question.
+Before optimizing an algorithm, I ask whether the computation itself can be simplified or eliminated. I explore alternative representations, mathematical reductions, symmetry and decomposition while considering time and space complexity.
 
-## Selected projects
-
-| Project | What it does |
-| --- | --- |
-| [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent) | Checks AI-generated claims against NVD and GitHub advisories and flags conflicting evidence. |
-| [Discreta](https://github.com/NAHTMP/discreta) | Clusters binary data using Hamming distance and shows which features characterize each group. |
-| [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model) | Uses serve statistics from 100,684 ATP matches to model the probability of holding serve. |
-| [Lieou](https://github.com/NAHTMP/misostasis) | Helps people discover nearby places. Built with a team using Next.js and PostGIS. |
-| [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Compares follower snapshots and detects communities in social graphs, entirely offline. |
-| [Nexum](https://github.com/NAHTMP/nexum) | Visualizes how directed cycles and binary search trees can coexist without reciprocal edges. |
-
-## Technical skills
-
-- **Languages** · Python, TypeScript, Java, C++, JavaScript, SQL
-- **Applications and data** · React, Next.js, JavaFX, PostgreSQL, PostGIS, MySQL, SQLite
-- **Development and testing** · Git, GitHub Actions, pytest, Vitest, Ruff, Maven
+In [Discreta](https://github.com/NAHTMP/discreta), bit-packed representations and XOR operations simplify Hamming distance calculations, while binary feature counts enable exact silhouette evaluation without constructing a pairwise distance matrix.
 
 <details>
-<summary>Selected coursework on Coursera</summary>
+<summary>My algorithmic design priorities</summary>
 
-- **Universidad de los Andes** · [Applied Data Science](https://www.coursera.org/learn/introduccion-ciencia-de-datos-aplicada), [Data Integration and Preparation](https://www.coursera.org/learn/integracion-y-preparacion-de-datos), [Predictive Modeling with Machine Learning](https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico)
-- **EPFL** · [Numerical Analysis for Engineers](https://www.coursera.org/learn/analyse-numerique)
+1. **Reduction** — Find a simpler equivalent problem.
+2. **Representation** — Encode information more efficiently.
+3. **Closed form** — Eliminate iteration through mathematical reasoning.
+4. **Duality and inversion** — Explore complementary or reverse formulations.
+5. **Symmetry** — Eliminate equivalent states and redundant operations.
+6. **Decomposition** — Separate independently solvable subproblems.
+7. **Precomputation and memoization** — Avoid repeated calculations.
+8. **Approximation and heuristics** — Trade controlled precision for computational efficiency when appropriate.
+9. **Parallelization** — Distribute the remaining computational workload.
 
 </details>
 
-## Languages and contact
+### Software architecture
 
-Spanish (native) · English (C1+) · French (B2+) · Learning Portuguese and German
+I design systems with their foreseeable evolution in mind. I favor modularity, separation of concerns and explicit interfaces, balancing extensibility against complexity, maintenance costs and unnecessary dependencies.
 
-[Email me](mailto:nah.alexander.nah@gmail.com) · [GitHub](https://github.com/NAHTMP)
+In **Precisio**, the mathematical engine is independent of the presentation layer, allowing expression evaluation, numerical operations and interface development to evolve separately.
+
+### Verification and experimentation
+
+I actively question my assumptions and treat failure as a source of information. I value reproducibility, independent verification and understanding the limitations of a solution.
+
+In [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model), I compared an analytical probability model against Monte Carlo simulations using serve statistics derived from 100,684 ATP matches.
+
+In [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent), deterministic rules evaluate LLM-generated claims against their supporting evidence, identifying inconsistencies and unsupported assertions.
+
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [CVE Intelligence Agent](https://github.com/NAHTMP/cve-intelligence-agent) | Vulnerability intelligence application combining NVD and GitHub advisories with LLM-generated reports and deterministic evidence validation. |
+| [Discreta](https://github.com/NAHTMP/discreta) | Incremental binary clustering engine using Hamming distance, deterministic mode refinement and exact statistical evaluation. |
+| [Tennis Markov Model](https://github.com/NAHTMP/tennis-markov-model) | Stochastic modeling of tennis games using Markov chains, Monte Carlo simulations and 35 years of ATP data. |
+| [Lieou](https://github.com/NAHTMP/misostasis) | Collaborative place-discovery application built with TypeScript, Next.js, PostgreSQL and PostGIS. |
+| [Instagram Toolkit](https://github.com/NAHTMP/instagram-toolkit) | Seven offline analytical tools for historical relationship analysis, graph exploration and community detection. |
+| [Nexum](https://github.com/NAHTMP/nexum) | Composite data structure combining directed cycles, auxiliary navigation nodes and binary search trees under strict directional constraints. |
+
+## Technical skills
+
+- **Programming languages** — Python, TypeScript, Java, C++, JavaScript, SQL
+- **Frameworks and libraries** — React, Next.js, JavaFX, Tkinter, Pygame, Typer, HTTPX
+- **Databases** — PostgreSQL, PostGIS, MySQL, SQLite
+- **Scientific computing** — Jupyter, Matplotlib, scikit-learn
+- **Development and testing** — Git, GitHub Actions, Docker, Maven, pytest, unittest, Vitest, Ruff
+- **Computational methods** — Graph algorithms, categorical clustering, Markov chains, Monte Carlo simulation and numerical analysis
+
+## Education and certifications
+
+**Universidad Nacional de Colombia**  
+Systems and Computer Engineering · In progress
+
+<details>
+<summary>Additional education through Coursera</summary>
+
+### Universidad de los Andes
+
+- [Introduction to Applied Data Science](https://www.coursera.org/learn/introduccion-ciencia-de-datos-aplicada)
+- [Data Integration and Preparation](https://www.coursera.org/learn/integracion-y-preparacion-de-datos)
+- [Predictive Modeling with Machine Learning](https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico)
+
+### École Polytechnique Fédérale de Lausanne — EPFL
+
+- [Numerical Analysis for Engineers](https://www.coursera.org/learn/analyse-numerique)
+
+</details>
+
+## Languages
+
+Spanish (Native) · English (C1+) · French (B2+)
+
+Currently learning Portuguese and German.
+
+## Contact
+
+[Email](mailto:nah.alexander.nah@gmail.com) · [GitHub](https://github.com/NAHTMP)
