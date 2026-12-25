@@ -1,4 +1,4 @@
-# Alex Herrera · NAHTMP
+# Alexander Herrera · NAHTMP
 
 I study Systems and Computer Engineering at **Universidad Nacional de Colombia** in Bogotá. I build software for data analysis and mathematical modeling, mostly in Python.
 
